@@ -1,5 +1,3 @@
-# Preset Settings
-
 ## Enhancement Presets
 Enhancement presets define how the single frames stored in a Frame Collection are preprocessed and enhanced before the rendering starts.
 
