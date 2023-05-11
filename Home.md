@@ -1,1 +1,2 @@
-Welcome to the octoprint-timelapseplus wiki!
+- [Getting Started](https://github.com/cmuche/octoprint-timelapseplus/wiki/Getting-Started)
+- [Preset Settings](https://github.com/cmuche/octoprint-timelapseplus/wiki/Preset-Settings)
