@@ -11,7 +11,7 @@ Histogram Equalization tries to optimize the image histogram. See [this link](ht
 ## Blur
 You can blur parts of your video. This is helpful if your webcam not only captures your printbed but also sensitive things next to your printer and you want to share the video with others.
 
-For this you can change the blur radius (higher values mean blurrier areas). You need to upload a greyscale blur mask image. Keep in mind that it should have the same dimensions as your webcam image (at least the same aspect ratio). Otherwise Timelapse+ has to resize it every time you render a video.
+For this you can change the blur radius (higher values mean blurrier areas). You need to upload a grayscale blur mask image. Keep in mind that it should have the same dimensions as your webcam image (at least the same aspect ratio). Otherwise Timelapse+ has to resize it every time you render a video.
 White areas in your mask define on which areas of vour video the blur effect applies, black means no blur. Grayscale images represent values in between, e.g. for smooth masks.
 
 ## Resize
