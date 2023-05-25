@@ -140,12 +140,18 @@ Extrudr PLA NX-2
 ```
 
 ## Frame Interpolation
+...following soon
 
 ### Interpolated Framerate
+...following soon
 
 ### Mode
+...following soon
 
 #### Motion Compensation Settings
-* Motion Estimation
-* Motion Search Algorithm
-* Motion Compensation
+* Motion Estimation\
+...following soon
+* Motion Search Algorithm\
+...following soon
+* Motion Compensation\
+...following soon
