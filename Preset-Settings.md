@@ -81,7 +81,28 @@ This is similar to _Blend_ but weights the last frames of a chunk more and there
 This adds a Fade-In and/or Fade-Out effect to the start and/or end of the video. The color can be customized.
 
 ## Pre/Post Roll
-...t.b.d.
+
+### Max Blur Radius / Zoom Factor
+
+### Pre-Roll and Post-Roll Settings
+
+#### Duration
+#### Type
+#### Ease Function
+
+### Text Settings
+
+#### Size
+#### Colors
+#### RegEx
 
 ## Frame Interpolation
-...t.b.d.
+
+### Interpolated Framerate
+
+### Mode
+
+#### Motion Compensation Settings
+* Motion Estimation
+* Motion Search Algorithm
+* Motion Compensation
