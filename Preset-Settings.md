@@ -115,7 +115,7 @@ If Text is enabled, Timelapse+ will show a text box displaying information of th
 The Size setting defined the size of the text, Text Color and Background Color define the color of it (similar to the Timecode text size).
 
 #### RegEx
-The RexEx defines which information are displayed and how they are formatted. The RegEx can define multiple groups. The expression is matched against the file name of the print for which the rendered Frame Collection was captured. The file extension will be stripped. If the expression matches, for each group result a new text line will be generated.
+The RexEx defines which information are displayed and how they are formatted. The RegEx can define multiple groups. The expression is matched against the file name of the print for which the rendered Frame Collection was captured. The file extension will be stripped. If the expression matches, a new text line will be generated for each group result.
 
 ##### Example
 Let's assume you have a GCODE file:\
