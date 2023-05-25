@@ -13,8 +13,10 @@ It could either be an endpoint which provides a single still JPG/JPEG image (whi
 or a stream (MJPEG/MP4/HLS). Keep in mind that Timelapse+ needs to do some extra transcoding when capturing your snapshots from a stream.
 So this could possibly affect your timing, depending on the extra time it needs for the conversion.
 
-## Webcam URL
+## Webcam URL or Webcam Script Path
 This is the URL of the mentioned image endpoint or stream.
+
+If you choose __Script__ as the Webcam Type, this will be the path to the script file which will be executed. Timelapse+ will pass a file path as an argument to the script and your script needs to create the snapshot as a jpg file at this location.
 
 ## Capture Mode and GCODE Preparation
 Timelapse+ has two modes to trigger snapshots.
