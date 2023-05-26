@@ -1,5 +1,3 @@
-On this page you will find some timelapse examples as GIF files.
-
 All timelapses have been directly generated with Timelapse+.
 
 ## Print Info
