@@ -3,5 +3,5 @@
 
 ### Stabilization
 
-#### Stabilization via GCODE
+#### Current Development State
 ![](https://github.com/cmuche/octoprint-timelapseplus/raw/master/assets/examples/stab.gif)
