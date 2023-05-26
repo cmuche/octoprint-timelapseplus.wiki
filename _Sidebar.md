@@ -3,3 +3,4 @@
 - Preset Settings
   - [Enhancement Presets](https://github.com/cmuche/octoprint-timelapseplus/wiki/Enhancement-Presets)
   - [Render Presets](https://github.com/cmuche/octoprint-timelapseplus/wiki/Render-Presets)
+- [Releases](https://github.com/cmuche/octoprint-timelapseplus/releases)
