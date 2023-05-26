@@ -1,0 +1,1 @@
+# [Getting Started](https://github.com/cmuche/octoprint-timelapseplus/wiki/Getting-Started)
