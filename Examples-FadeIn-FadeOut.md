@@ -1,5 +1,5 @@
 ## Examples
-[Go back](https://github.com/cmuche/octoprint-timelapseplus/wiki/Examples)
+[Go back to the Examples](https://github.com/cmuche/octoprint-timelapseplus/wiki/Examples)
 
 ### Fade-In/Fade-Out Effects
 
