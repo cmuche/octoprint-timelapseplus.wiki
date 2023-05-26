@@ -1,3 +1,4 @@
+- [Examples](https://github.com/cmuche/octoprint-timelapseplus/wiki/Examples)
 - [Getting Started](https://github.com/cmuche/octoprint-timelapseplus/wiki/Getting-Started)
 - Preset Settings
   - [Enhancement Presets](https://github.com/cmuche/octoprint-timelapseplus/wiki/Enhancement-Presets)
