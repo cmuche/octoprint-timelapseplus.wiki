@@ -90,18 +90,19 @@ Extrudr PLA NX-2
 ```
 
 ## Frame Interpolation
-...following soon
+With Frame Interpolation you can generate Frames between your captured Frames. This increases the framerate and/or length of your final timelapse.
 
 ### Interpolated Framerate
-...following soon
+This will be the final framerate of your timelapse. All frames which are needed to reach this framerate (based on your base framerate described above) will be auto-generated. As an example: If you choose `10` as your base Framerate and `30` as your Interpolated Framerate, it would generate `20` frames for every second.
 
 ### Mode
-...following soon
+There are two modes which define how missing frames will be calculated.
+
+* __Blend__\
+Base frames are just blended into another. This is cheap and fast.
+* __Motion Compensated__\
+This uses motion detection algorithms to determine which parts of the interpolated base frames have moved. It will try to mimic this movement and tries to guess what in-between-frames would look like. Keeep in mind that this is very costly and can take quite a lot of time.
 
 #### Motion Compensation Settings
-* Motion Estimation\
-...following soon
-* Motion Search Algorithm\
-...following soon
-* Motion Compensation\
-...following soon
+If you choose _Motion Compensated_ you can fine-tune the algorithm parameters.
+You can find more information about these settings [here](http://underpop.online.fr/f/ffmpeg/help/minterpolate.htm.gz).
