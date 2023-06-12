@@ -1,5 +1,6 @@
-## Cura
+If you want to use the command-based snapshot mode, you need to tell Timelapse+ in your GCODE where it should take a snapshot. To do this you need to include the `@SNAPSHOT` (or something else if you changed it in the settings) command e.g. on a layer change.
 
+## Cura
 ![image](https://github.com/cmuche/octoprint-timelapseplus/assets/14235338/3eb4090a-b4df-47f9-a689-1527fec75018)
 ![image](https://github.com/cmuche/octoprint-timelapseplus/assets/14235338/076ec4f1-1f4d-473e-a15f-9bed16064845)
 ![image](https://github.com/cmuche/octoprint-timelapseplus/assets/14235338/8ef58dfe-64d6-4b6a-9745-6df9118bafc5)
