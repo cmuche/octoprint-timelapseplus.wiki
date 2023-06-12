@@ -4,7 +4,7 @@
 ### Stabilization (Current Development State)
 
 #### Stabilized Timelapse
-![](https://cmuche.de/timelapseplus/examples/stab.gif)
+![](https://github.com/cmuche/octoprint-timelapseplus/raw/master/assets/examples/stab.gif)
 
 #### While Printing
-![](https://cmuche.de/timelapseplus/examples/stab-print.gif)
+![](https://github.com/cmuche/octoprint-timelapseplus/raw/master/assets/examples/stab-print.gif)
