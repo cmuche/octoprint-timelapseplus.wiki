@@ -6,7 +6,7 @@ The examples are based on two test prints:
 
 | Blue Benchy                                                                               | Red Benchy                                                                                |
 |------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------|
-| ![](https://cmuche.de/timelapseplus/examples/benchy-b.jpg) | ![](https://cmuche.de/timelapseplus/examples/benchy-r.jpg) |
+| ![](https://github.com/cmuche/octoprint-timelapseplus/raw/master/assets/examples/benchy-b.jpg) | ![](https://github.com/cmuche/octoprint-timelapseplus/raw/master/assets/examples/benchy-r.jpg) |
 | <ul><li>240 Frames</li><li>Snapshot Trigger: GCODE Command</li><li>Print Time: ~2h 30m</li></ul> | <ul><li>878 Frames</li><li>Snapshot Trigger: Timer (10 seconds)</li><li>Print Time: ~2h 30m</li></ul>                      |
 
 ## Examples
