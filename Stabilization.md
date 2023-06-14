@@ -50,10 +50,10 @@ This is the speed at which Timelapse+ tries to move to the parking position.
 Timelapse+ has the capability to introduce small delays before and after capturing the actual snapshot while the print head is parked. This feature helps eliminate minor issues or imperfections that may arise due to limitations of your printer or camera. Adjust these values accordingly if you encounter blurry snapshots (where the head moves back before the snapshot is fully captured) or if the print head hasn't reached its parking position yet (resulting in snapshots taken too early). Additionally, you can try enabling Timelapse+ to wait for the printer's movement by adding an M400 command, ensuring that the printer doesn't execute further GCODE commands until it has finished its movement. But keep in mind that longer wait times may lead to more filament oozing out your nozzle.
 
 ### Retraction
-...
+A retraction (as well as unretraction) will be performed when parking the print head. You can adjust the settings for this operation here. As a starting point, it is a good idea to replicate the retraction settings you have configured in your slicer for your printer.
 
 ### Infill Look-Ahead
-...
+To minimize the impact of the stabilization process on the print quality, Timelapse+ can try to perform stabilized snapshot capturing when printing the infill rather than the perimeters. Therefore, it will scan your GCODE file when a print is started and tries to detect where infill blocks are. Your slicer needs to write the infill block information into the produced GCODE file. If a snapshot is triggered which should be stabilized, Timelapse+ then tries to delay the capturing process until the next time your printer prints an infill. If there won't be any infill before the snapshot after that, Timelapse+ will perform the snapshot capturing immediately.
 
 ### Oozing Compensation
-...
+While the print head is parked, it is mostly unavoidable that your nozzle oozes some filament during the movement process. To countersteer against that, Timelapse+ can calculate how long the parking and capturing process will last and how much filament will ooze out of the nozzle in that time. When retracting before parking, this additional amount will be retracted. Be careful with this feature: A value too high can lead to under-extrusion when resuming after a snapshot. You will need to play around with this value a bit until it fits your printer.
