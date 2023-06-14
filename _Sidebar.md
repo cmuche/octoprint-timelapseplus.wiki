@@ -1,6 +1,7 @@
 - [Examples](https://github.com/cmuche/octoprint-timelapseplus/wiki/Examples)
 - [Getting Started](https://github.com/cmuche/octoprint-timelapseplus/wiki/Getting-Started)
 - [GCODE Modifications](https://github.com/cmuche/octoprint-timelapseplus/wiki/GCODE-Modifications)
+- [Stabilization](https://github.com/cmuche/octoprint-timelapseplus/wiki/Stabilization)
 - Preset Settings
   - [Enhancement Presets](https://github.com/cmuche/octoprint-timelapseplus/wiki/Enhancement-Presets)
   - [Render Presets](https://github.com/cmuche/octoprint-timelapseplus/wiki/Render-Presets)
