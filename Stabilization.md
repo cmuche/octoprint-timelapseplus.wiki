@@ -8,14 +8,15 @@ To get an idea what a stabilized timelapse looks like, you can have a look at [t
 
 In genreral, the process for a stabilized snapshot is this:
 
-1. Retract (and lift print head)
-2. Move to the calculated parking position
-3. Wait a defined amount of time
-4. Take the snapshot
-5. Wait a defined amount of time
-6. Move back to the printing position
-7. Unretract (and lower print head)
-8. Continue print
+1. Calculate the parking position for the current snapshot
+2. Retract (and lift print head)
+3. Move to the calculated parking position
+4. Wait a defined amount of time
+5. Take the snapshot
+6. Wait a defined amount of time
+7. Move back to the printing position
+8. Unretract (and lower print head)
+9. Continue print
 
 ## Stabilization Settings
 
