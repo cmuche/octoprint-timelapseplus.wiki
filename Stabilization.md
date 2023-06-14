@@ -1,6 +1,8 @@
 ## Stabilization
 ...
 
+Examples can be found [here](https://github.com/cmuche/octoprint-timelapseplus/wiki/Examples-Stabilization).
+
 ### Printer
 ...
 
