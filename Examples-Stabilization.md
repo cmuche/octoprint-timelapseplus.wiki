@@ -1,7 +1,7 @@
 ## Examples
 [Go back to the Examples](https://github.com/cmuche/octoprint-timelapseplus/wiki/Examples)
 
-### Stabilization (Current Development State)
+### Stabilization
 
 #### Stabilized Timelapse
 
