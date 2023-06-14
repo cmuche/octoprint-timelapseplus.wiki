@@ -4,6 +4,17 @@ When the Stabilization feature is enabled, Timelapse+ will park the print head i
 
 To get an idea what a stabilized timelapse looks like, you can have a look at [the examples page here](https://github.com/cmuche/octoprint-timelapseplus/wiki/Examples-Stabilization).
 
+In genreral, the process for a stabilized snapshot is this:
+
+1. Retract (and lift print head)
+2. Move to the calculated parking position
+3. Wait a defined amount of time
+4. Take the snapshot
+5. Wait a defined amount of time
+6. Move back to the printing position
+7. Unretract (and lower print head)
+8. Continue print
+
 ## Stabilization Settings
 
 ### Printer
@@ -24,16 +35,16 @@ _Note: If you set the Z-value to an absolute (non-relative) value, you must ensu
 If you select relative positioning, the value for the axis is calculated relative to the current position when a stabilized snapshot is initiated. This is particularly useful for the Z-axis to ensure that the print head is always positioned above your model, regardless of the current height.
 
 ##### Animation
-...
+The Animation type creates an animation of the axis throughout the duration of all the snapshots. When the print starts, Timelapse+ determines the number of snapshots it will capture during the entire print time and dynamically calculates the corresponding position for each snapshot. You need to set a start and end value that define the starting and ending points for the animation. For cyclic animations, you can also specify the number of cycles, which determines how many times the animation should be repeated. A preview graph of your selected animation will also be displayed.
 
 ### Movement
-...
+In this section you define the parameters for moving to the parking position.
 
 #### Move Speed
-...
+This is the speed at which Timelapse+ tries to move to the parking position.
 
 #### Waiting
-...
+Timelapse+ has the capability to introduce small delays before and after capturing the actual snapshot while the print head is parked. This feature helps eliminate minor issues or imperfections that may arise due to limitations of your printer or camera. Adjust these values accordingly if you encounter blurry snapshots (where the head moves back before the snapshot is fully captured) or if the print head hasn't reached its parking position yet (resulting in snapshots taken too early). Additionally, you can try enabling Timelapse+ to wait for the printer's movement by adding an M400 command, ensuring that the printer doesn't execute further GCODE commands until it has finished its movement. But keep in mind that longer wait times may lead to more filament oozing out your nozzle.
 
 ### Retraction
 ...
