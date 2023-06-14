@@ -4,6 +4,8 @@ When the Stabilization feature is enabled, Timelapse+ will park the print head i
 
 To get an idea what a stabilized timelapse looks like, you can have a look at [the examples page here](https://github.com/cmuche/octoprint-timelapseplus/wiki/Examples-Stabilization).
 
+## Concept
+
 In genreral, the process for a stabilized snapshot is this:
 
 1. Retract (and lift print head)
