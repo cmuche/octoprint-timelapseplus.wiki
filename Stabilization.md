@@ -53,7 +53,25 @@ Timelapse+ has the capability to introduce small delays before and after capturi
 A retraction (as well as unretraction) will be performed when parking the print head. You can adjust the settings for this operation here. As a starting point, it is a good idea to replicate the retraction settings you have configured in your slicer for your printer.
 
 ### Infill Look-Ahead
-To minimize the impact of the stabilization process on the print quality, Timelapse+ can try to perform stabilized snapshot capturing when printing the infill rather than the perimeters. Therefore, it will scan your GCODE file when a print is started and tries to detect where infill blocks are. Your slicer needs to write the infill block information into the produced GCODE file. If a snapshot is triggered which should be stabilized, Timelapse+ then tries to delay the capturing process until the next time your printer prints an infill. If there won't be any infill before the snapshot after that, Timelapse+ will perform the snapshot capturing immediately.
+To minimize the impact of the stabilization process on print quality, Timelapse+ attempts to perform stabilized snapshot capturing during the printing of infill rather than perimeters. Your GCODE file will be scanned when a print is started and Timelapse+ tries to identify the locations of infill blocks. Your slicer must include the infill block information in the generated GCODE file. If a snapshot is triggered and requires stabilization, Timelapse+ then attempts to delay the capturing process until your printer reaches the next infill printing stage. If there are no further infill sections before the subsequent snapshot, Timelapse+ will proceed with immediate snapshot capturing.
+
+E.g. Cura and Prusa Slicer will include those information by default. You can check if your slicer does that by looking into your generated GCODE file. It should contain lines like this:
+
+```
+...
+;TYPE:Internal infill
+...
+;TYPE:FILL
+...
+```
+
+as well as blocks for other features like
+
+```
+...
+;TYPE:SUPPORT
+...
+```
 
 ### Oozing Compensation
-While the print head is parked, it is mostly unavoidable that your nozzle oozes some filament during the movement process. To countersteer against that, Timelapse+ can calculate how long the parking and capturing process will last and how much filament will ooze out of the nozzle in that time. When retracting before parking, this additional amount will be retracted. Be careful with this feature: A value too high can lead to under-extrusion when resuming after a snapshot. You will need to play around with this value a bit until it fits your printer.
+While the print head is parked, it is almost inevitable for your nozzle to experience some filament oozing during the movement process. To mitigate this, Timelapse+ has the ability to calculate the expected duration of the parking and capturing process, as well as the amount of filament likely to ooze out during that time. When retracting before parking, this extra filament will be retracted as well. However, exercise caution with this feature: setting the value too high can result in under-extrusion upon resuming after a snapshot. It may require some experimentation to find the optimal value for your printer.
