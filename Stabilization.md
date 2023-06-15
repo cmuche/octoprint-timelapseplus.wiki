@@ -26,6 +26,9 @@ Here you need to set up your printer's behavior.
 #### G90/G91 Extruder Overwrite
 Activate this option if the extruder mode is also determined by `G90`/`G91` commands. The GCODE Commands `G90` and `G91` specify whether movement commands should be interpreted as relative or absolute values. In certain firmwares (e.g. Marlin-based firmwares), this setting also applies to the behavior of the extruder, which can only be exclusively set through `M82`/`M83` commands. This setting is necessary for the stabilization feature to work properly.
 
+#### Limits
+Configure the min/max values for each of your axes here. These values will be used before every stabilization attempt. If the desired parking position is out of the printer's limits, the snapshot will fail and Timelapse+ will perform an unstable fallback snapshot.
+
 ### Parking Position
 In this section you configure the position in which the print head should be parked for the snapshot capturing. Every axis can be controlled individually (with some limitations fpr the Z-axis).
 
