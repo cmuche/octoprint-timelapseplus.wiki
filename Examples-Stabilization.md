@@ -3,9 +3,15 @@
 
 ### Stabilization
 
-#### Stabilized Timelapse
+#### Stabilized Timelapses
 
-https://github.com/cmuche/octoprint-timelapseplus/assets/14235338/b3c91138-e4e5-49bc-9f1e-db824295bb21
+
+https://github.com/cmuche/octoprint-timelapseplus/assets/14235338/02c921ad-45ad-4fab-8322-46f831f922d4
+
+
+https://github.com/cmuche/octoprint-timelapseplus/assets/14235338/e76d91b7-d202-478f-9edb-9b1e81ebaafa
+
+
 
 #### Process
 
