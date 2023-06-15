@@ -30,7 +30,7 @@ Activate this option if the extruder mode is also determined by `G90`/`G91` comm
 Configure the min/max values for each of your axes here. These values will be used before every stabilization attempt. If the desired parking position is out of the printer's limits, the snapshot will fail and Timelapse+ will perform an unstable fallback snapshot.
 
 ### Parking Position
-In this section you configure the position in which the print head should be parked for the snapshot capturing. Every axis can be controlled individually (with some limitations fpr the Z-axis).
+In this section you configure the position in which the print head should be parked for the snapshot capturing. Every axis can be controlled individually (with some limitations for the Z-axis).
 
 ##### Fixed
 If the value for an axis is fixed, it means that the print head will be consistently parked in that position for every snapshot. The axis remains stationary throughout the final timelapse.
