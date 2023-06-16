@@ -5,4 +5,5 @@
 - Preset Settings
   - [Enhancement Presets](https://github.com/cmuche/octoprint-timelapseplus/wiki/Enhancement-Presets)
   - [Render Presets](https://github.com/cmuche/octoprint-timelapseplus/wiki/Render-Presets)
+- [Download Log Files](https://github.com/cmuche/octoprint-timelapseplus/wiki/Download-Log-Files)
 - [Releases](https://github.com/cmuche/octoprint-timelapseplus/releases)
