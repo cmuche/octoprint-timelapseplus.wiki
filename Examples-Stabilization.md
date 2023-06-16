@@ -9,6 +9,10 @@
 https://github.com/cmuche/octoprint-timelapseplus/assets/14235338/02c921ad-45ad-4fab-8322-46f831f922d4
 
 
+https://github.com/cmuche/octoprint-timelapseplus/assets/14235338/c93e9c9c-8425-49b8-8ece-9d2f8433c4dd
+
+
+
 https://github.com/cmuche/octoprint-timelapseplus/assets/14235338/e76d91b7-d202-478f-9edb-9b1e81ebaafa
 
 
