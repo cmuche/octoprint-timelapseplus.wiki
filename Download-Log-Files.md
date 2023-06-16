@@ -1,4 +1,4 @@
-## Gathering Log Files
+## Download Log Files
 
 If you encounter any issues, require assistance, or need to open an Issue here on GitHub, it may be necessary to retrieve the log files from Timelapse+. You can easily download them from the settings page of OctoLapse:
 
