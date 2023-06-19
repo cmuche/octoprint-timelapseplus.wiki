@@ -12,7 +12,7 @@ https://github.com/cmuche/octoprint-timelapseplus/assets/14235338/ea3b49a5-f700-
 
 
 
-#### Short Timelapse and Fade/Blur Animations
+#### Short Timelapse
 
 https://github.com/cmuche/octoprint-timelapseplus/assets/14235338/cf31d4e5-43c6-4f1e-a437-e119d735f5fd
 
