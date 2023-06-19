@@ -20,5 +20,8 @@ https://github.com/cmuche/octoprint-timelapseplus/assets/14235338/cf31d4e5-43c6-
 
 #### Final Frame and Zoom Animation
 
-https://github.com/cmuche/octoprint-timelapseplus/assets/14235338/5b0ad700-9933-4564-954f-1d453646d925
+
+
+https://github.com/cmuche/octoprint-timelapseplus/assets/14235338/e8a97ce5-c3e1-4e2d-92ad-65d88f28b7d5
+
 
